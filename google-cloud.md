@@ -251,6 +251,6 @@ Go to <https://console.cloud.google.com/apis/credentials?authuser=dzagashev@gmai
 Create OAuth client credentials:
 
 URL: <https://domain>
-Redirect URL: <https://domain/oauth.html>
+Redirect URL: <https://domain/oauth>
 
 Save the credentials and update the backend config with `clientId` and `clientSecret`.
